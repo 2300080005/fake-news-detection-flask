@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Fake News Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>📰 Fake News Detection System</h1>
+
+        
+
+        <div class="info-box">
+            <h3>About Project</h3>
+
+            <p>
+                This NLP-based system uses TF-IDF Vectorization and
+                Logistic Regression to classify news articles as
+                Real or Fake News.
+            </p>
+        </div>
+
+        <form action="/predict" method="post">
+
+            <textarea
+                name="news"
+                rows="10"
+                placeholder="Paste news article here..."
+                required>{{ news_text if news_text else '' }}</textarea>
+
+            <br>
+
+            <button type="submit">
+                Analyze News
+            </button>
+
+            <button type="reset" class="clear-btn">
+                Clear
+            </button>
+
+        </form>
+
+        {% if error %}
+        <div class="error-box">
+            {{ error }}
+        </div>
+        {% endif %}
+
+        {% if prediction %}
+
+        <div class="result">
+
+            {% if prediction == "REAL NEWS" %}
+            <h2 class="real">{{ prediction }}</h2>
+            {% else %}
+            <h2 class="fake">{{ prediction }}</h2>
+            {% endif %}
+
+            <p class="confidence">
+                Confidence: {{ confidence }}%
+            </p>
+
+            <p>
+                Reliability: <strong>{{ reliability }}</strong>
+            </p>
+
+        </div>
+
+        {% endif %}
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,96 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 70%;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 0px 12px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.accuracy {
+    text-align: center;
+    color: #0078ff;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.info-box {
+    background: #eef5ff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+textarea {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    resize: vertical;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #0078ff;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    margin-top: 15px;
+    margin-right: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #005fd1;
+}
+
+.clear-btn {
+    background-color: #666;
+}
+
+.clear-btn:hover {
+    background-color: #444;
+}
+
+.result {
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #eef5ff;
+}
+
+.real {
+    color: green;
+}
+
+.fake {
+    color: red;
+}
+
+.confidence {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.error-box {
+    margin-top: 20px;
+    background: #ffe5e5;
+    color: #cc0000;
+    padding: 15px;
+    border-radius: 8px;
+}
